@@ -40,6 +40,6 @@ php artisan test
 
 The 27 tests cover sign-in, password resets, profiles, the admin page, who may edit a post, and escaping of scripts.
 
-## Before putting it online
+## Limits before putting it online
 
 Set `APP_ENV=production` and `APP_DEBUG=false`, and use HTTPS. Commenting has no rate limit yet, so add one to stop spam.
