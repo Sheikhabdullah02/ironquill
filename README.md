@@ -1,4 +1,4 @@
-# Ironquill
+# Ironquill: a secure Laravel blog rebuilt from vulnerable PHP
 
 A small blog that began as deliberately vulnerable PHP and was rebuilt in Laravel so the old attacks no longer work. People can register, write posts, comment and search. Admins can see the list of users.
 
